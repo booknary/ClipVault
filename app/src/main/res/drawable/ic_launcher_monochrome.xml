@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Refined Material You monochrome adaptive icon centered cleanly inside 66dp safe zone -->
+    <!-- Back stacked card outline silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.4"
+        android:pathData="M39,28 L71,28 C74.31,28 77,30.69 77,34 L77,70 C77,73.31 74.31,76 71,76 L71,76 L71,36 C71,33.79 69.21,32 67,32 L39,32 Z" />
+    <!-- Main rounded clipboard card with clasp & clean cutouts (evenOdd) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M45,25 L59,25 C61.21,25 63,26.79 63,29 L63,31 L67,31 C70.31,31 73,33.69 73,37 L73,75 C73,78.31 70.31,81 67,81 L37,81 C33.69,81 31,78.31 31,75 L31,37 C31,33.69 33.69,31 37,31 L41,31 L41,29 C41,26.79 42.79,25 45,25 Z M46,29 C45.45,29 45,29.45 45,30 C45,30.55 45.45,31 46,31 L58,31 C58.55,31 59,30.55 59,30 C59,29.45 58.55,29 58,29 Z M41,45 C39.34,45 38,46.34 38,48 C38,49.66 39.34,51 41,51 L63,51 C64.66,51 66,49.66 66,48 C66,46.34 64.66,45 63,45 Z M41,56 C39.34,56 38,57.34 38,59 C38,60.66 39.34,62 41,62 L59,62 C60.66,62 62,60.66 62,59 C62,57.34 60.66,56 59,56 Z M41,67 C39.34,67 38,68.34 38,70 C38,71.66 39.34,73 41,73 L53,73 C54.66,73 56,71.66 56,70 C56,68.34 54.66,67 53,67 Z" />
+</vector>

@@ -1,0 +1,33 @@
+# Local portable toolchain (never commit!)
+.tooling/
+
+# Personal extracted migration data (PRIVACY - never commit or bundle!)
+exports/
+*.sqlite3
+*.sqlite3-*
+*.clipvault
+
+# Release APK artifacts (distributed via GitHub Releases, not Git history)
+release/
+*.apk
+*.aab
+
+# Android / Gradle build outputs & local files
+.gradle/
+.idea/
+local.properties
+*.iml
+**/build/
+captures/
+.cxx/
+*.hprof
+
+# Signing keystores (keep local & private!)
+keystore/
+*.jks
+*.keystore
+signing.properties
+
+# OS / Editor
+.DS_Store
+Thumbs.db

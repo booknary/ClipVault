@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClipVault</string>
+    <string name="tile_label">剪藏速查</string>
+    <string name="save_to_clipvault">存入 ClipVault</string>
+    <string name="accessibility_service_label">ClipVault 剪贴板捕获助手</string>
+    <string name="accessibility_service_description">可选增强服务：当你在其他应用中复制文本时，辅助感知复制事件并触发剪贴板记录。所有数据仅保存在本机，不上传云端。</string>
+    <string name="shortcut_capture_short">抓取剪贴板</string>
+    <string name="shortcut_capture_long">立即读取并保存当前剪贴板</string>
+    <string name="shortcut_overlay_short">速查历史</string>
+    <string name="shortcut_overlay_long">打开悬浮剪贴板历史速查</string>
+</resources>
